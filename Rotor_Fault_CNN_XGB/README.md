@@ -4,7 +4,7 @@ Turbine rotor fault diagnosis by classifying shaft-orbit images with a CNN + XGB
 
 A rotor's X–Y vibration signals trace an orbit whose shape reflects its condition. This project classifies orbits into 5 fault classes (circle, ellipse, outer-8, inner-8, banana). It combines a CNN on orbit images with handcrafted signal features, and an XGBoost model tuned with Grid Search CV reaches 90.8% test accuracy.
 
-📓 Full walkthrough (data, preprocessing, models, results): Rotor_Orbit_Fault_Classification_CNN_XGBoost.ipynb
+📓 Full walkthrough (data, preprocessing, models, results): OrbitNet.ipynb
 
 Stack: Python, TensorFlow/Keras, OpenCV, scikit-learn, XGBoost
 
